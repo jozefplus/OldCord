@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_call" android:title="Call"
+        android:icon="@android:drawable/ic_menu_call" android:showAsAction="always"
+        android:visible="false" />
+    <item android:id="@+id/menu_refresh" android:title="@string/refresh"
+        android:icon="@android:drawable/ic_menu_rotate" android:showAsAction="ifRoom" />
+    <item android:id="@+id/menu_profile" android:title="My Profile"
+        android:showAsAction="never" />
+    <item android:id="@+id/menu_settings" android:title="Settings"
+        android:showAsAction="never" />
+    <item android:id="@+id/menu_logout" android:title="@string/logout"
+        android:showAsAction="never" />
+</menu>

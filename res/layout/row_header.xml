@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:paddingTop="12dp">
+    <TextView android:id="@+id/title" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:paddingLeft="12dp" android:paddingBottom="2dp"
+        android:textAllCaps="true" android:textStyle="bold" android:textColor="#33b5e5"
+        android:textAppearance="?android:attr/textAppearanceSmall" />
+    <View android:layout_width="match_parent" android:layout_height="2dp" android:background="#33b5e5" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+build/
+deps/
+*.apk
+*.keystore
+*.log
+*.png
+!res/**/*.png

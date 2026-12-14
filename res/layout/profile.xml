@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Banner + Overlapping Left Avatar -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/banner"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:background="#5865f2"
+                android:scaleType="centerCrop" />
+
+            <ImageView
+                android:id="@+id/avatar"
+                android:layout_width="84dp"
+                android:layout_height="84dp"
+                android:layout_alignParentLeft="true"
+                android:layout_marginLeft="14dp"
+                android:layout_marginTop="76dp"
+                android:background="#000000"
+                android:padding="4dp"
+                android:scaleType="centerCrop" />
+
+            <ProgressBar
+                android:id="@+id/progress"
+                style="?android:attr/progressBarStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="126dp"
+                android:layout_marginRight="14dp" />
+        </RelativeLayout>
+
+        <!-- Identity + Bio + Badges + Connections + Actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="18dp">
+
+            <TextView
+                android:id="@+id/displayname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:textColor="#ffffff"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/username"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="#aaaaaa" />
+
+            <TextView
+                android:id="@+id/pronouns"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="2dp"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="#33b5e5"
+                android:visibility="gone" />
+
+            <!-- Action Buttons -->
+            <LinearLayout
+                android:id="@+id/actions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingTop="10dp">
+
+                <Button
+                    android:id="@+id/dmbtn"
+                    style="?android:attr/buttonStyleSmall"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Message" />
+
+                <Button
+                    android:id="@+id/friendbtn"
+                    style="?android:attr/buttonStyleSmall"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Add Friend" />
+
+                <Button
+                    android:id="@+id/blockbtn"
+                    style="?android:attr/buttonStyleSmall"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Block"
+                    android:textColor="#ff4444" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/editbtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Edit Profile &amp; Settings"
+                android:visibility="gone" />
+
+            <!-- Achievements / Badges -->
+            <TextView
+                android:id="@+id/badgeshdr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="14dp"
+                android:paddingBottom="2dp"
+                android:text="ACHIEVEMENTS &amp; BADGES"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="#33b5e5"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <View
+                android:id="@+id/badgesdiv"
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#33b5e5"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/badges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="6dp"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="#dddddd"
+                android:visibility="gone" />
+
+            <!-- About Me / Bio -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="14dp"
+                android:paddingBottom="2dp"
+                android:text="ABOUT ME"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="#33b5e5"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#33b5e5" />
+
+            <TextView
+                android:id="@+id/bio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autoLink="web"
+                android:paddingTop="6dp"
+                android:text="No bio set."
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:textColor="#dddddd"
+                android:textColorLink="#33b5e5" />
+
+            <!-- Connections -->
+            <TextView
+                android:id="@+id/connhdr"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="14dp"
+                android:paddingBottom="2dp"
+                android:text="CONNECTIONS"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="#33b5e5"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <View
+                android:id="@+id/conndiv"
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="#33b5e5"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/connections"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="6dp"
+                android:visibility="gone" />
+
+            <!-- Mutuals -->
+            <TextView
+                android:id="@+id/mutuals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="12dp"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="#888888"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
