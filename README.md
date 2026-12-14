@@ -1,6 +1,8 @@
 # OldCord
 
-Lightweight native Discord client for **Android 4.4+ (`armeabi-v7a`, 256 MB+ RAM)** with a period-accurate Holo Dark UI, modern TLS 1.3 networking, and **DAVE E2EE** voice calls.
+An unofficial, independent, **Discord-compatible** native client for **Android 4.4+ (`armeabi-v7a`, 256 MB+ RAM)** with a period-accurate Holo Dark UI, modern TLS 1.3 networking, and **DAVE E2EE** voice calls.
+
+> **Disclaimer:** OldCord is an independent open-source project and is **not** affiliated with, endorsed by, or connected to Discord Inc. Connecting to Discord with a user account via any third-party client is against Discord's Terms of Service; use at your own risk (Bot tokens or secondary accounts are recommended).
 
 ## Features
 - **Universal Android 4.4+ (`minSdkVersion 19`, `armeabi-v7a`):** Runs on legacy 32-bit ARMv7 devices (256 MB+ RAM) as well as modern ARM64 Android phones with 32-bit ABI support.
@@ -22,3 +24,6 @@ chmod +x build.sh scripts/build-deps.sh
 ## Installing
 - **Android 4.4–13:** `adb install -r build/OldCord.apk` (or `./build.sh install` with `DEV=ip:port`)
 - **Android 14+:** `adb install --bypass-low-target-sdk-block -r build/OldCord.apk`
+
+## License
+OldCord's source code is licensed under the [MIT License](LICENSE). Third-party libraries fetched by `scripts/build-deps.sh` (Conscrypt, OpenSSL, mlspp, libdave, Opus, libsodium, nlohmann/json) remain under their respective open-source licenses.
